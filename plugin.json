@@ -1,0 +1,9 @@
+{
+  "id": "rust",
+  "name": "Rust",
+  "version": "1.0.0",
+  "description": "Runs rust-analyzer for Rust: errors and warnings, also cargo check's, completion, hover, go to definition, signature help, formatting and the outline.",
+  "author": "vaclovas2020",
+  "main": "index.js",
+  "minMatrixVersion": "1.12.2"
+}
